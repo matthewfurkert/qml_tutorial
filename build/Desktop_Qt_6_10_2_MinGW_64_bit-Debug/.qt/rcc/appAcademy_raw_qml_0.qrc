@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/qt/qml/Academy/">
+    <file alias="Main.qml">C:/Users/matthew/Documents/QT/Academy/Main.qml</file>
+    <file alias="ClimateControls.qml">C:/Users/matthew/Documents/QT/Academy/ClimateControls.qml</file>
+    <file alias="ZoneControls.qml">C:/Users/matthew/Documents/QT/Academy/ZoneControls.qml</file>
+  </qresource>
+</RCC>
+

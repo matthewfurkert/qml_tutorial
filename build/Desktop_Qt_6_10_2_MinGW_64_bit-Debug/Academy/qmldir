@@ -1,0 +1,8 @@
+module Academy
+typeinfo appAcademy.qmltypes
+prefer :/qt/qml/Academy/
+Main 254.0 Main.qml
+ClimateControls 254.0 ClimateControls.qml
+ZoneControls 254.0 ZoneControls.qml
+depends QtQuick
+

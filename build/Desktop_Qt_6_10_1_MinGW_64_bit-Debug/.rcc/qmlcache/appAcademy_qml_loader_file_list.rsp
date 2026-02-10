@@ -1,0 +1,9 @@
+--resource
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qmake_Academy.qrc
+--resource
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/appAcademy_raw_qml_0.qrc
+--resource
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/appAcademy_raw_res_0.qrc
+/qt/qml/Academy/Main.qml
+/qt/qml/Academy/ClimateControls.qml
+/qt/qml/Academy/ZoneControls.qml

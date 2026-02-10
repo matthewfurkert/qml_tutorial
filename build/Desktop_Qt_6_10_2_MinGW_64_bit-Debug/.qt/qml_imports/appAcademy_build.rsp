@@ -1,0 +1,15 @@
+-rootPath
+C:/Users/matthew/Documents/QT/Academy
+-cmake-output
+-output-file
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/qml_imports/appAcademy_build.cmake
+-importPath
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug
+-importPath
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Academy
+-importPath
+C:/Qt/6.10.2/mingw_64/qml
+-qrcFiles
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qmake_Academy.qrc
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/appAcademy_raw_qml_0.qrc
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/appAcademy_raw_res_0.qrc

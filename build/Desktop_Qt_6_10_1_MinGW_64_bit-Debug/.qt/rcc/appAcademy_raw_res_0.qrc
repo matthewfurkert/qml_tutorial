@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Academy/">
+    <file alias="assets/BrushedMetal.jpg">C:/Users/matthew/Documents/QT/Academy/assets/BrushedMetal.jpg</file>
+  </qresource>
+</RCC>
+

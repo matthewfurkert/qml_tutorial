@@ -1,0 +1,16 @@
+-I
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug
+-I
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/Academy
+-I
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug
+-I
+C:/Qt/6.10.2/mingw_64/qml
+--resource
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qmake_Academy.qrc
+--resource
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/appAcademy_raw_qml_0.qrc
+--resource
+C:/Users/matthew/Documents/QT/Academy/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/appAcademy_raw_res_0.qrc
+--module
+Academy
